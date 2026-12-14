@@ -1,4 +1,4 @@
-print("Welcome to Student Management System")
+print("Welcome from feature two")
 students = []
 
 def add_student():
