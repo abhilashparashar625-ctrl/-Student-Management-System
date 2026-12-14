@@ -22,12 +22,22 @@ def show_students():
         print("Name:", student["name"])
         print("Roll:", student["roll"])
         print("----------------")
+def search_student():
+    roll = input("Enter roll number to search: ")
 
+    for student in students:
+        if student["roll"] == roll:
+            print("Student found!")
+            print(student)
+            return
+
+    print("Student not found")
 while True:
     print("\nSTUDENT MANAGEMENT SYSTEM")
     print("1. Add Student")
     print("2. Show Students")
     print("3. Exit")
+    print("4. Search Student")
 
     choice = input("Enter your choice: ")
 
@@ -37,6 +47,8 @@ while True:
         show_students()
     elif choice == "3":
         break
+    elif choice == "4":
+    search_student()    
     else:
         print("Invalid choice")
 
