@@ -1,5 +1,7 @@
 print("Welcome to Student Management System")
 students = []
+def contact():
+    print("Contact: student@example.com")
 
 def add_student():
     name = input("Enter student name: ")
